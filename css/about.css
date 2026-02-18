@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* { 
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+.start-container {
+    background-color: #F0F0F0;
+    height: 2100px; 
+    width: 100%;
+    position: relative;
+    overflow: hidden; 
+}
+
+.background-circle {
+    position: absolute;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.05);
+    z-index: 1; 
+}
+
+.circle-left {
+    width: 1072px;
+    height: 1131px;
+    top: -100px; 
+    left: -550px;
+}
+
+.circle-right-1 {
+    width: 1125px;
+    height: 1328px;
+    top: 50px;
+    right: -600px;
+}
+
+.circle-right-2 {
+    width: 830px;
+    height: 830px;
+    top: 1250px;
+    right: -400px;
+}
+
+.start-container h1 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 100px;
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 900;
+    text-align: center;
+    color: #961937;
+    font-size: 48px;
+    width: 100%;
+    margin: 10px 0 0 0;
+    padding: 0;
+    z-index: 2;
+}
+
+.text-block1 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 230px;
+    font-size: 24px;
+    font-weight: 500;
+    text-align: center;
+    border: 4px solid #182035;
+    border-radius: 15px;
+    padding: 10px 20px; 
+    background-color: #F0F0F0; 
+    z-index: 2;
+}
+
+.start-container h1 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 100px;
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 900;
+    text-align: center;
+    color: #961937;
+    font-size: 48px;
+    width: 100%;
+    margin: 10px 0 0 0;
+    padding: 0;
+    z-index: 2;
+}
+
+.rectangle {
+    width: 680px;
+    height: 350px;
+    background-color: #F0F0F0;
+    border-radius: 15px;
+    border: 4px solid #182035;
+    position: absolute;
+    z-index: 10;
+    overflow: visible;
+    cursor: default;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.struct-img {
+    width: 220px;
+    height: 220px;
+    border-radius: 15px;
+    object-fit: cover;
+    z-index: 11;
+    border: 4px solid #182035;
+}
+
+.struct-img-left {
+    margin: 20px; 
+}
+
+.struct-img-right {
+    margin: 20px; 
+}
+
+
+.text-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    text-align: center;
+    width: 210px;
+    height: 200px;
+    padding: 10px 0;
+    position: relative;
+    top: -15px; 
+    left: -90px; 
+}
+
+
+.position-text {
+    width: 280px;
+    height: 50px;
+    background-color: #961937;
+    border-radius: 15px;
+    margin-top: -50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.position-text p {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin: 0;
+    padding: 0 10px;
+    text-align: center;
+}
+
+.name-text {
+    width: 350px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background-color: transparent;
+    margin-top: 80px;
+    margin-left: -20px;
+}
+
+.name-text p {
+    color: #182035;
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0;
+    padding: 0 10px;
+    text-align: center;
+}
+
+.rectangle-left .text-container {
+    order: 2;
+    margin-right: 20px; 
+    margin-left: 40px; 
+}
+
+.rectangle-right .text-container {
+    left: 25px; 
+    right: -50px; 
+}
+
+.rectangle-1 { 
+    top: 580px; 
+    left: calc(50% - 430px);
+}
+
+.rectangle-2 { 
+    top: 950px; 
+    left: calc(50% - 150px); 
+}
+
+.rectangle-3 { 
+    top: 1320px; 
+    left: calc(50% - 430px);
+}
+
+.rectangle-4 {
+    top: 1690px;
+    left: calc(50% - 150px);
+}
+
+
+
+.rectangle-left .text-container {
+    order: 2;
+}
+
+.rectangle-left .struct-img-left {
+    order: 1;
+}
+
+.rectangle-right .text-container {
+    order: 1;
+}
+
+.rectangle-right .struct-img-right {
+    order: 2;
+}
